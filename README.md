@@ -5,7 +5,7 @@
 恋爱吧是一款安卓情侣 App：两个人绑定后，互相授权，就能看到对方今天的状态、位置和动态，聊天、记点滴、留足迹。核心功能免费。
 
 - 官网介绍：https://love-app.dsjie.cn:375/
-- 正式版下载：https://love-app.dsjie.cn:375/app/lianai-1.0.00.apk
+- 正式版下载：https://love-app.dsjie.cn:375/app/lianai-1.0.01.apk
 - 作者主页：https://dsjie.cn/
 
 ## 介绍海报
@@ -38,13 +38,20 @@
 
 ## 下载
 
-安卓正式版 1.0.00：
+安卓正式版 1.0.01：
 
-https://love-app.dsjie.cn:375/app/lianai-1.0.00.apk
+https://love-app.dsjie.cn:375/app/lianai-1.0.01.apk
 
 也可以先打开官网介绍页了解功能再下载：https://love-app.dsjie.cn:375/
 
 ## 历史版本
+
+### 1.0.01（2026-12-26）
+
+- 优化聊天与对讲体验
+- 优化资料与通知显示
+- 优化管理与多端适配
+- 修复已知问题
 
 ### 1.0.00（2026-12-25）正式版首发
 
