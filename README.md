@@ -74,7 +74,7 @@ https://love-app.dsjie.cn:375/app/lianai-1.0.00.apk
 ## 反馈
 
 - App 内：我的 → 系统设置 → 帮助与反馈，可以提交反馈和查看官方回复。
-- 反馈 QQ：2748859465
+- QQ 群：1139103387，[点击链接加入群聊【恋爱吧】官方交流群](https://qm.qq.com/q/dCxrmoUw6I)
 
 ## 说明
 
